@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>OrnamentAz – Haqqımızda</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial;
+        background-color: #f6f2ed;
+        color: #3a2a1f;
+        line-height: 1.7;
+    }
+
+    /* Logo */
+    .header {
+        width: 100%;
+        padding: 20px 40px;
+        display: flex;
+        align-items: center;
+        background-color: #fff;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+
+    .header img {
+        height: 70px; /* orta ölçü, çox kiçik deyil */
+    }
+
+    /* Layout */
+    .container {
+        display: grid;
+        grid-template-columns: 1fr 2fr 1fr;
+        gap: 20px;
+        padding: 40px;
+    }
+
+    .side-images {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .side-images img {
+        width: 100%;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .about-box {
+        background-color: white;
+        padding: 30px 40px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    }
+
+    h1 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    h2 {
+        font-size: 24px;
+        margin-top: 24px;
+    }
+
+    ul li {
+        margin-bottom: 8px;
+    }
+
+    @media (max-width: 900px) {
+        .container {
+            grid-template-columns: 1fr;
+        }
+        .side-images {
+            flex-direction: row;
+            overflow-x: scroll;
+        }
+        .side-images img {
+            width: 200px;
+            flex-shrink: 0;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Header with Logo -->
+<div class="header">
+    <img src="loqo.ornamentaz.png" alt="OrnamentAz Logo">
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+    <!-- Left Images -->
+    <div class="side-images">
+        <img src="img-left-1.jpg">
+        <img src="img-left-2.jpg">
+        <img src="img-left-3.jpg">
+    </div>
+
+    <!-- ABOUT US TEXT -->
+    <div class="about-box">
+        <h1>OrnamentAz — Keçmişin mirası</h1>
+
+        <p>
+            OrnamentAz – milli ornamentlərin ruhunu divarlarınıza daşıyan ilham mənbəyidir.
+            Biz hər naxışa, hər rəngə səmimi yanaşma ilə can verir, keçmişimizin səsini
+            müasir üslubla birləşdiririk. Biz sıradan bir dekorasiya deyil, hər divarda
+            tarixin və mədəniyyətimizin estetik hekayəsini yaşadırıq.
+        </p>
+
+        <p>
+            “OrnamentAz” Azərbaycanın ilk divar kağızı istehsalçılarından biridir. Bizim üçün dizayn bir sənət formasıdır;
+            onun kökləri millətimizin dərin yaddaşına söykənir. Tarixin hər qatında gizlənmiş ornamentlər
+            nümunələrimizdə yenidən canlanır. Hər ev milli sərvətlərimizlə bəzənir.
+            OrnamentAz – keçmiş və gələcək arasında körpü quraraq, hər divarı Azərbaycan ruhu ilə bəzəyir.
+        </p>
+
+        <h2>İlham mənbələrimiz</h2>
+
+        <ul>
+            <li>Qobustan qayaüstü rəsmləri – daşlardakı qədim naxışların minilliklərə qədər uzanan nağılı.</li>
+            <li>Xalça sənəti – əzəmətli naxış motivləri ilə toxunan, xalqımızın tarixini hər naxışda daşıyan incəsənət.</li>
+            <li>Kələğayı ornamentləri – qadınlarımızın sevgi dolu naxışlarından ilham alan zərif nümunələr.</li>
+        </ul>
+
+        <p>
+            Hər birini diqqətlə seçir, hər divar kağızında onların sənətkar ruhunu, naxışlarının sirli dəst-xəttini
+            hiss etdiririk. “OrnamentAz” yaradıcı komandası inanır ki, divar kağızı vasitəsilə bu mədəniyyət
+            nümunələrini gələcək nəsillərə estetik formada ötürmək mümkündür. Hər naxışımızda minilliklərə uzanan
+            nəfəs var; hər rəngdə xalqımızın mənəvi zənginliyi əks olunur. Səmimi və inamlı addımlarla irəliləyən
+            həvəsimiz, sizi milli irsimizin dərindən hiss etdirəcək işlər doğurur.
+        </p>
+    </div>
+
+    <!-- Right Images -->
+    <div class="side-images">
+        <img src="img-right-1.jpg">
+        <img src="img-right-2.jpg">
+        <img src="img-right-3.jpg">
+    </div>
+
+</div>
+
+</body>
+</html>
